@@ -52,5 +52,6 @@ This project automates vehicle entry/exit monitoring, live parking occupancy cou
 Developed as part of the Digital Electronics Circuit (DEC) Project at **IIIT Bhubaneswar (EEE Department)**:
 
 * **Ayushman Sethy** (Reg. No: B324011)
-* **Baba Prasad Rath** (Reg. No: B324012)
-* **Bipin Chourasia** (Reg. No: B324013)
+
+* **Dibya Ranjan Pany** (Reg. No: B324014)
+* 
