@@ -14,7 +14,8 @@ This project automates vehicle entry/exit monitoring, live parking occupancy cou
 
 ## 🖼️ Circuit Schematic
 
-![Circuit Diagram](./assets/Screenshot 2026-08-15 014318.png)
+![Circuit Diagram](./assets/Screenshot%202026-08-15%20014318.png)
+
 
 ---
 
