@@ -54,4 +54,4 @@ Developed as part of the Digital Electronics Circuit (DEC) Project at **IIIT Bhu
 * **Ayushman Sethy** (Reg. No: B324011)
 
 * **Dibya Ranjan Pany** (Reg. No: B324014)
-* 
+
