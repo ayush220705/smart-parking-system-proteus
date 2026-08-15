@@ -14,7 +14,7 @@ This project automates vehicle entry/exit monitoring, live parking occupancy cou
 
 ## 🖼️ Circuit Schematic
 
-![Circuit Diagram](./assets/circuit-diagram.png)
+![Circuit Diagram](./Smart-Parking-System-Proteus/assets/Screenshot 2026-08-15 014318.png)
 
 ---
 
