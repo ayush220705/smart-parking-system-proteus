@@ -36,6 +36,7 @@ This project automates vehicle entry/exit monitoring, live parking occupancy cou
 4. **Barrier Control:** The HIGH logic level drives the **L293D motor driver**, rotating the motor to close the barrier gate and prevent further entry.
 5. **Reopening:** Once a vehicle exits and the count drops below 8, the motor reverses direction to open the gate.
 
+![Reference Diagram](./Smart-Parking-System-Proteus/real life.jpg)
 ---
 
 ## 🚀 How to Run the Simulation
